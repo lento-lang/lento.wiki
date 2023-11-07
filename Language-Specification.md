@@ -1,0 +1,1 @@
+\> [View the language specification here](https://github.com/lento-lang/Lento/blob/faa08724fa99a68a44c1f5d6a4e58e288a7c50c2/docs/language_specification_v1.pdf).
